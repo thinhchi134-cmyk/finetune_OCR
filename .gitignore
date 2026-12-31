@@ -1,0 +1,44 @@
+# Third-party pinned clone (official PaddleOCR v3.8.0 @ 5cf92330) — not part of this repo
+PaddleOCR/
+
+# Junk / tooling
+nul
+.opencode/
+
+# Runtime data, models, databases (regenerable or sensitive — never commit)
+drawing_ocr_studio/workspace/
+drawing_ocr_studio/workspace_e2e/
+*.db
+*.db.bak*
+*.pdparams
+*.pdiparams
+*.pdopt
+*.states
+*.onnx
+*.pth
+*.pt
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+*.egg-info/
+
+# Node / frontend build output
+node_modules/
+dist/
+*.tsbuildinfo
+
+# Logs
+*.log
+
+# Binary images & evidence artifacts — may contain client drawing content and
+# the GitHub repo is PUBLIC, so these are never committed (code only).
+*.png
+*.jpg
+*.jpeg
+drawing_ocr_studio/evidence/
+drawing_ocr_studio/docs/evidence/
+drawing_ocr_studio/tests/fixtures/

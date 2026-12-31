@@ -1,0 +1,29 @@
+{
+  "host": "127.0.0.1",
+  "port": 8080,
+  "ocr": {
+    "worker_python": "C:\\Users\\thinh.nq\\AppData\\Local\\Programs\\Python\\Python312\\python.exe",
+    "worker_script": "backend/ocr_worker.py",
+    "pipeline_root": "C:\\Users\\thinh.nq\\OneDrive - ACONS\\Documents\\symbol_matching",
+    "det_model": "PP-OCRv5_server_det",
+    "rec_model": "PP-OCRv5_server_rec",
+    "model_root": "~/.paddlex/official_models",
+    "device": "gpu:0",
+    "allow_cpu_fallback": false,
+    "resolution_mode": "fixed",
+    "limit_side_len": 1920,
+    "det_thresh": 0.3,
+    "det_box_thresh": 0.6,
+    "det_unclip_ratio": 1.5,
+    "det_max_side_limit": 4000,
+    "crop_padding": 2,
+    "dedup_iou": 0.5,
+    "dedup_contain": 0.85,
+    "tesseract_exe": "C:\\Program Files\\Tesseract-OCR\\tesseract.exe",
+    "tesseract_languages": "eng+vie",
+    "tesseract_psm": 7,
+    "tesseract_oem": 1,
+    "tesseract_timeout": 30.0,
+    "worker_timeout_s": 900.0
+  }
+}
